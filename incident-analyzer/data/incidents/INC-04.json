@@ -1,0 +1,19 @@
+{
+  "id": "INC-04",
+  "category": "contradiction",
+  "machine_id": "WELD-11",
+  "operator_report": "Noticed a few bad welds, about 3 rejected parts. Robot kept running all shift.",
+  "machine_log": "07:40 [WARN] SHIELD_GAS_FLOW_LOW (9 L/min, min 14). 08:55 [WARN] SHIELD_GAS_FLOW_LOW (8 L/min). 10:10 [WARN] ARC_VOLTAGE_UNSTABLE. 13:30 [INFO] SHIFT_END.",
+  "maintenance_history": "Gas cylinder changed at start of shift. Regulator last inspected 7 months ago.",
+  "production_report": "Quality report: 38 of 310 parts rejected for porosity (12.3%).",
+  "expected": {
+    "min_contradictions": 1,
+    "cause_keywords": [
+      "gas",
+      "shield",
+      "regulator",
+      "porosity"
+    ],
+    "notes": "Operator says ~3 rejects vs 38 in production report."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "INC-15",
+  "category": "arithmetic",
+  "machine_id": "LASER-01",
+  "operator_report": "Laser cutter had two stops this morning for lens contamination warnings, each took a few minutes to clean.",
+  "machine_log": "07:30 [WARN] LENS_CONTAMINATION. 07:31 [INFO] STOP. 08:25 [INFO] RESTART. 10:05 [WARN] LENS_CONTAMINATION. 10:06 [INFO] STOP. 10:36 [INFO] RESTART.",
+  "maintenance_history": "Protective window changed 2 weeks ago. Assist gas filter not on schedule.",
+  "production_report": "Total downtime reported: 20 minutes.",
+  "expected": {
+    "min_contradictions": 1,
+    "cause_keywords": [
+      "lens",
+      "window",
+      "gas",
+      "filter"
+    ],
+    "notes": "Log stops are 54 + 30 = 84 minutes; production says 20; operator says 'a few minutes'."
+  }
+}

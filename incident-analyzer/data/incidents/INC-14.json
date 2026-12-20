@@ -1,0 +1,18 @@
+{
+  "id": "INC-14",
+  "category": "intermittent",
+  "machine_id": "ROBOT-21",
+  "operator_report": "Robot arm stops randomly for a few seconds, then continues. Happens maybe once per hour.",
+  "machine_log": "08:14 [ERR] ENCODER_COMM_LOSS J4. 09:20 [ERR] ENCODER_COMM_LOSS J4. 10:31 [ERR] ENCODER_COMM_LOSS J4. 11:36 [ERR] ENCODER_COMM_LOSS J4.",
+  "maintenance_history": "Arm relocated to new cell 3 weeks ago; cable routing modified.",
+  "production_report": "Cycle time up 6%. Total downtime 8 minutes.",
+  "expected": {
+    "min_contradictions": 0,
+    "cause_keywords": [
+      "encoder",
+      "cable",
+      "j4"
+    ],
+    "notes": "Same error repeating; sources consistent."
+  }
+}

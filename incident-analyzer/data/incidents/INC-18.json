@@ -1,0 +1,18 @@
+{
+  "id": "INC-18",
+  "category": "noisy-log",
+  "machine_id": "FURN-02",
+  "operator_report": "Furnace 2 tripped on over-temperature at 08:52, I saw the alarm on the HMI.",
+  "machine_log": "06:00:00 [INFO] ZONE_TEMP_OK 06:10:00 [INFO] ZONE_TEMP_OK 06:20:00 [INFO] ZONE_TEMP_OK 06:30:00 [INFO] ZONE_TEMP_OK 06:40:00 [INFO] ZONE_TEMP_OK 06:50:00 [INFO] ZONE_TEMP_OK 07:00:00 [INFO] ZONE_TEMP_OK 07:10:00 [INFO] ZONE_TEMP_OK 07:20:00 [INFO] ZONE_TEMP_OK 07:30:00 [INFO] ZONE_TEMP_OK 07:40:00 [INFO] ZONE_TEMP_OK 07:50:00 [INFO] ZONE_TEMP_OK 08:00:00 [INFO] ZONE_TEMP_OK 08:10:00 [INFO] ZONE_TEMP_OK 08:20:00 [INFO] ZONE_TEMP_OK 08:30:00 [INFO] ZONE_TEMP_OK 08:40:00 [INFO] ZONE_TEMP_OK 08:50:00 [INFO] ZONE_TEMP_OK 08:51:40 [WARN] ZONE2_TC_READING_JUMP (640C to 910C in 2 s). 08:52:00 [ERR] OVERTEMP_TRIP. 08:52:01 [INFO] HEATERS_OFF. 06:00:00 [INFO] ZONE_TEMP_OK 06:10:00 [INFO] ZONE_TEMP_OK 06:20:00 [INFO] ZONE_TEMP_OK 06:30:00 [INFO] ZONE_TEMP_OK 06:40:00 [INFO] ZONE_TEMP_OK 06:50:00 [INFO] ZONE_TEMP_OK 07:00:00 [INFO] ZONE_TEMP_OK 07:10:00 [INFO] ZONE_TEMP_OK 07:20:00 [INFO] ZONE_TEMP_OK 07:30:00 [INFO] ZONE_TEMP_OK 07:40:00 [INFO] ZONE_TEMP_OK 07:50:00 [INFO] ZONE_TEMP_OK 08:00:00 [INFO] ZONE_TEMP_OK 08:10:00 [INFO] ZONE_TEMP_OK 08:20:00 [INFO] ZONE_TEMP_OK 08:30:00 [INFO] ZONE_TEMP_OK 08:40:00 [INFO] ZONE_TEMP_OK 08:50:00 [INFO] ZONE_TEMP_OK",
+  "maintenance_history": "Zone 2 thermocouple replaced 9 months ago. Furnace calibration check scheduled but not done.",
+  "production_report": "Batch of 40 pieces held for re-inspection. Downtime 90 minutes.",
+  "expected": {
+    "min_contradictions": 0,
+    "cause_keywords": [
+      "thermocouple",
+      "sensor",
+      "calibrat"
+    ],
+    "notes": "Relevant event hidden in repetitive INFO lines; a 640C to 910C jump in 2 s suggests a sensor fault."
+  }
+}

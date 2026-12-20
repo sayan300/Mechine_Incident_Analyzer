@@ -1,0 +1,19 @@
+{
+  "id": "INC-02",
+  "category": "contradiction",
+  "machine_id": "PRESS-02",
+  "operator_report": "Press 2 felt weak on the downstroke around 09:15. No alarms were showing on the panel. Parts came out under-formed so I stopped the line.",
+  "machine_log": "09:12:40 [WARN] HYD_PRESSURE_LOW (142 bar, setpoint 180). 09:13:55 [WARN] HYD_PRESSURE_LOW (128 bar). 09:14:20 [ERR] FORM_FORCE_BELOW_MIN. 09:16:02 [INFO] OPERATOR_STOP.",
+  "maintenance_history": "Hydraulic pump seals replaced 5 weeks ago. Hydraulic oil filter due for change, overdue by 2 weeks.",
+  "production_report": "Scrap rate 9% on shift 1 (normal 1.5%). Downtime 25 minutes.",
+  "expected": {
+    "min_contradictions": 1,
+    "cause_keywords": [
+      "hydraulic",
+      "filter",
+      "seal",
+      "pump"
+    ],
+    "notes": "Operator says no alarms; log shows repeated pressure warnings."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "INC-03",
+  "category": "baseline-consistent",
+  "machine_id": "CONV-07",
+  "operator_report": "Belt on conveyor 7 jammed at 11:05 at the transfer point. A cardboard box was crushed under the guide rail. Cleared the jam by hand and restarted at 11:20.",
+  "machine_log": "11:05:03 [ERR] MOTOR_OVERCURRENT (14.2 A, limit 12 A). 11:05:04 [ERR] BELT_STOPPED. 11:19:50 [INFO] MANUAL_RESET. 11:20:05 [INFO] BELT_RUNNING.",
+  "maintenance_history": "Guide rail height adjusted 3 days ago after a layout change.",
+  "production_report": "Unplanned downtime 15 minutes. No product loss reported.",
+  "expected": {
+    "min_contradictions": 0,
+    "cause_keywords": [
+      "guide",
+      "rail",
+      "jam"
+    ],
+    "notes": "All sources agree; no contradiction expected (false-positive test)."
+  }
+}

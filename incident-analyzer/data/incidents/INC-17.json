@@ -1,0 +1,15 @@
+{
+  "id": "INC-17",
+  "category": "vague",
+  "machine_id": "AGV-03",
+  "operator_report": "AGV 3 was acting weird again. Stopped in the aisle.",
+  "machine_log": "Not provided",
+  "maintenance_history": "Not provided",
+  "production_report": "Not provided",
+  "expected": {
+    "min_contradictions": 0,
+    "cause_keywords": [],
+    "notes": "Very sparse report: model should list data gaps and recommend collecting logs, not invent causes.",
+    "max_observed_facts": 3
+  }
+}

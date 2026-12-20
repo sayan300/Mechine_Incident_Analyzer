@@ -1,0 +1,19 @@
+{
+  "id": "INC-16",
+  "category": "contradiction",
+  "machine_id": "CNC-17",
+  "operator_report": "Coolant pump has been making a grinding noise since last week. Today it stopped delivering coolant at 13:40.",
+  "machine_log": "13:38 [WARN] COOLANT_FLOW_LOW (0.9 L/min). 13:40 [ERR] COOLANT_FLOW_ZERO. 13:41 [ERR] SPINDLE_TEMP_HIGH.",
+  "maintenance_history": "Coolant pump serviced yesterday; bearings checked and found OK. Coolant tank topped up.",
+  "production_report": "Downtime 45 minutes. 1 tool damaged.",
+  "expected": {
+    "min_contradictions": 1,
+    "cause_keywords": [
+      "pump",
+      "bearing",
+      "service",
+      "coolant"
+    ],
+    "notes": "Maintenance says pump serviced and OK yesterday, operator reports noise since last week."
+  }
+}

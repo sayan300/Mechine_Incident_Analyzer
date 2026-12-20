@@ -1,0 +1,19 @@
+{
+  "id": "INC-06",
+  "category": "contradiction",
+  "machine_id": "PACK-09",
+  "operator_report": "Line stopped 5 times during the morning, mostly film jams at the sealer.",
+  "machine_log": "06:12 [ERR] FILM_TENSION_FAULT. 06:48 [ERR] SEALER_JAM. 07:20 [ERR] SEALER_JAM. 07:55 [ERR] FILM_TENSION_FAULT. 08:31 [ERR] SEALER_JAM. 09:02 [ERR] PHOTOEYE_BLOCKED. 09:40 [ERR] SEALER_JAM. 10:15 [ERR] FILM_TENSION_FAULT.",
+  "maintenance_history": "Film roll supplier changed last week. Sealer jaw teflon tape replaced 10 days ago.",
+  "production_report": "8 line stops logged, 52 minutes total downtime.",
+  "expected": {
+    "min_contradictions": 1,
+    "cause_keywords": [
+      "film",
+      "tension",
+      "sealer",
+      "supplier"
+    ],
+    "notes": "Operator counts 5 stops; log and production report show 8."
+  }
+}

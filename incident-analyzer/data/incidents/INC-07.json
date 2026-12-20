@@ -1,0 +1,18 @@
+{
+  "id": "INC-07",
+  "category": "missing-data",
+  "machine_id": "MILL-05",
+  "operator_report": "Mill 5 spindle made a squealing noise and I shut it down at 15:10 to be safe.",
+  "machine_log": "15:09:40 [WARN] SPINDLE_LOAD_HIGH (112%). 15:10:02 [INFO] OPERATOR_STOP.",
+  "maintenance_history": "Not provided",
+  "production_report": "Downtime 40 minutes. No scrap.",
+  "expected": {
+    "min_contradictions": 0,
+    "cause_keywords": [
+      "lubric",
+      "spindle",
+      "bearing"
+    ],
+    "notes": "Maintenance history missing: model should say so, keep confidence low, not invent history."
+  }
+}

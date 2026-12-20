@@ -1,0 +1,18 @@
+{
+  "id": "INC-13",
+  "category": "contradiction",
+  "machine_id": "PAINT-02",
+  "operator_report": "Paint booth 2 had orange peel finish on door panels. Humidity in the booth was normal as far as I could see.",
+  "machine_log": "10:00 [INFO] BOOTH_RH 81%. 10:30 [WARN] BOOTH_RH_HIGH (83%, limit 65%). 11:00 [WARN] BOOTH_RH_HIGH (84%). 11:20 [INFO] DEHUMIDIFIER_FAULT.",
+  "maintenance_history": "Dehumidifier filter replaced 4 months ago. Booth air balance check overdue.",
+  "production_report": "Rework on 26 door panels. No machine downtime.",
+  "expected": {
+    "min_contradictions": 1,
+    "cause_keywords": [
+      "dehumid",
+      "humidity",
+      "air"
+    ],
+    "notes": "Operator says humidity normal; log shows over limit."
+  }
+}

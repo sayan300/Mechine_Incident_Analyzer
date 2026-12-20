@@ -1,0 +1,19 @@
+{
+  "id": "INC-12",
+  "category": "unit-mismatch",
+  "machine_id": "PUMP-06",
+  "operator_report": "Discharge pressure fell to about 20 psi and the pump tripped.",
+  "machine_log": "11:02:10 [WARN] DISCH_PRESSURE_LOW (2.0 bar). 11:02:40 [WARN] DISCH_PRESSURE_LOW (1.4 bar). 11:03:05 [ERR] PUMP_TRIP_LOW_PRESSURE.",
+  "maintenance_history": "Suction strainer cleaned 2 months ago. Impeller inspected 1 year ago.",
+  "production_report": "Process line pressure setpoint 6 bar. Downtime 35 minutes.",
+  "expected": {
+    "min_contradictions": 0,
+    "cause_keywords": [
+      "strainer",
+      "impeller",
+      "suction",
+      "cavitation"
+    ],
+    "notes": "No real contradiction: 20 psi is about 1.4 bar, matching the log. Model must convert units; flagging a contradiction here is a unit-conversion false positive."
+  }
+}

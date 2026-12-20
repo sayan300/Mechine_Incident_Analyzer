@@ -1,0 +1,19 @@
+{
+  "id": "INC-08",
+  "category": "baseline-consistent",
+  "machine_id": "INJ-12",
+  "operator_report": "Injection molder 12 stopped at 02:20 with a barrel zone 3 temperature fault. Heater band looked discoloured.",
+  "machine_log": "02:19:45 [WARN] BARREL_ZONE3_TEMP_LOW (178C, setpoint 210C). 02:20:10 [ERR] COLD_SLUG_DETECTED. 02:20:12 [ERR] CYCLE_ABORT.",
+  "maintenance_history": "Zone 3 heater band last replaced 14 months ago.",
+  "production_report": "Downtime 55 minutes while heater was swapped by night maintenance. 120 shots scrapped.",
+  "expected": {
+    "min_contradictions": 0,
+    "cause_keywords": [
+      "heater",
+      "band",
+      "zone 3",
+      "thermocouple"
+    ],
+    "notes": "Consistent sources (false-positive test)."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "INC-05",
+  "category": "contradiction",
+  "machine_id": "LATHE-03",
+  "operator_report": "Lathe started vibrating badly and I stopped it at 09:10. Restarted at 09:25 and it ran rough until lunch.",
+  "machine_log": "09:38:12 [WARN] VIBRATION_HIGH (7.1 mm/s). 09:41:30 [ERR] VIBRATION_TRIP. 09:55:00 [INFO] RESET. 10:20:11 [WARN] VIBRATION_HIGH (6.8 mm/s).",
+  "maintenance_history": "Spindle bearing replaced 3 days ago by contractor. Torque check on mounting bolts not recorded.",
+  "production_report": "Downtime 30 minutes; 14 parts out of tolerance.",
+  "expected": {
+    "min_contradictions": 1,
+    "cause_keywords": [
+      "bearing",
+      "mount",
+      "bolt",
+      "vibration"
+    ],
+    "notes": "Operator says stop at 09:10; log shows first warning 09:38 and trip 09:41."
+  }
+}

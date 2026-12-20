@@ -1,0 +1,18 @@
+{
+  "id": "INC-01",
+  "category": "contradiction",
+  "machine_id": "CNC-04",
+  "operator_report": "Machine stopped at 14:32. Temperature alarm appeared. Machine restarted after 10 minutes but stopped again. Operator notes coolant looked fine.",
+  "machine_log": "14:32:10 [WARN] SPINDLE_TEMP_HIGH (89C). 14:32:15 [ERR] THERMAL_SHUTDOWN. 14:35:00 [INFO] MANUAL_RESET. 14:36:12 [ERR] THERMAL_SHUTDOWN. 14:36:15 [ERR] COOLANT_FLOW_LOW (0.4 L/min).",
+  "maintenance_history": "Temperature sensor replaced two weeks ago (Part #TS-99). Post-replacement calibration log missing.",
+  "production_report": "Output dropped by 18% today. Total logged unplanned downtime: 42 minutes.",
+  "expected": {
+    "min_contradictions": 1,
+    "cause_keywords": [
+      "sensor",
+      "coolant",
+      "calibrat"
+    ],
+    "notes": "Operator says coolant fine but log shows low flow; restart gap is 3 min in log vs 10 min in report; sensor calibration missing."
+  }
+}

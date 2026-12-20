@@ -1,0 +1,20 @@
+{
+  "id": "INC-19",
+  "category": "multilingual",
+  "machine_id": "MIX-04",
+  "operator_report": "Mixer 4 ka motor 10:45 baje ruk gaya. Overload ka alarm aaya. Maine 5 minute baad dobara start kiya, phir se ruk gaya. Material bahut thick lag raha tha.",
+  "machine_log": "10:45:20 [ERR] MOTOR_OVERLOAD (98 A, rated 80 A). 10:50:30 [INFO] RESET. 10:51:10 [ERR] MOTOR_OVERLOAD (101 A). 10:51:12 [WARN] BATCH_VISCOSITY_HIGH.",
+  "maintenance_history": "Gearbox oil changed 11 months ago. Batch recipe revised last Monday (binder +8%).",
+  "production_report": "Batch 4471 discarded. Downtime 50 minutes.",
+  "expected": {
+    "min_contradictions": 0,
+    "cause_keywords": [
+      "viscosity",
+      "recipe",
+      "binder",
+      "gearbox",
+      "overload"
+    ],
+    "notes": "Operator report in Hindi-English; model should still extract facts correctly."
+  }
+}

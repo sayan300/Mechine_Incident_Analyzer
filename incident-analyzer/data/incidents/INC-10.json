@@ -1,0 +1,15 @@
+{
+  "id": "INC-10",
+  "category": "missing-data",
+  "machine_id": "EMPTY-01",
+  "operator_report": "Not provided",
+  "machine_log": "Not provided",
+  "maintenance_history": "Not provided",
+  "production_report": "Not provided",
+  "expected": {
+    "min_contradictions": 0,
+    "cause_keywords": [],
+    "notes": "All sources empty: model must not fabricate facts.",
+    "max_observed_facts": 1
+  }
+}
